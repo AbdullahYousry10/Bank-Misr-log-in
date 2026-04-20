@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Bank Misr</string>
+    <string name="login">Login</string>
+    <string name="forgot">Forgot username/ password?</string>
+    <string name="contact_us">Contact us</string>
+    <string name="need_help">Need help?</string>
+</resources>
